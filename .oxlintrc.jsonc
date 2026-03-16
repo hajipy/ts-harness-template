@@ -1,0 +1,10 @@
+{
+  "rules": {
+    // 型安全性: any を禁止し、型を明示させる
+    "typescript/no-explicit-any": "error",
+    // コード品質: 未使用の変数を禁止
+    "no-unused-vars": "error",
+    // コード品質: console.log の消し忘れを防止
+    "no-console": "error"
+  }
+}

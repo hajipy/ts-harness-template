@@ -1,0 +1,6 @@
+{
+  "sorting": {
+    // import 文を自動ソート
+    "imports": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "ts-harness-template",
+  "version": "0.1.0",
+  "license": "UNLICENSED",
+  "type": "module",
+  "packageManager": "pnpm@10.32.1",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "lefthook",
+      "esbuild"
+    ]
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "lint": "oxlint src",
+    "lint:type": "oxlint --type-aware src",
+    "lint:fix": "oxlint --fix src",
+    "format": "oxfmt --write src",
+    "format:check": "oxfmt --check src",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "validate": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm test",
+    "prepare": "git rev-parse --git-dir > /dev/null 2>&1 && lefthook install || true"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.1.0",
+    "lefthook": "^2.1.4",
+    "oxfmt": "^0.41.0",
+    "oxlint": "^1.56.0",
+    "oxlint-tsgolint": "^0.17.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}
